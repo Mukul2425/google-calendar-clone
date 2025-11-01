@@ -1,0 +1,53 @@
+.event-item {
+  background-color: #fff;
+  border-left: 3px solid #4285f4;
+  border-radius: 4px;
+  padding: 4px 8px;
+  margin: 2px 0;
+  cursor: pointer;
+  transition: box-shadow 0.15s, transform 0.15s;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.event-item:hover {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px);
+}
+
+.event-item.compact {
+  padding: 2px 6px;
+  font-size: 11px;
+  margin: 1px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.event-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.event-time {
+  font-size: 10px;
+  color: #5f6368;
+  font-weight: 500;
+}
+
+.event-title {
+  font-weight: 500;
+  color: #3c4043;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.event-time-compact {
+  font-size: 10px;
+  color: #5f6368;
+}
+

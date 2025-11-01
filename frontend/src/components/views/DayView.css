@@ -1,0 +1,91 @@
+.day-view {
+  padding: 16px 32px;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.day-grid {
+  display: flex;
+  height: 100%;
+  min-height: 1440px; /* 24 hours * 60px */
+}
+
+.day-time-column {
+  width: 64px;
+  border-right: 1px solid #dadce0;
+  flex-shrink: 0;
+}
+
+.day-header-spacer {
+  height: 64px;
+  border-bottom: 1px solid #dadce0;
+}
+
+.day-hour-marker {
+  height: 60px;
+  font-size: 11px;
+  color: #5f6368;
+  padding: 4px 8px;
+  text-align: right;
+  border-bottom: 1px solid #e8eaed;
+}
+
+.day-main-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.day-main-column.today {
+  background-color: #fef7e0;
+}
+
+.day-header {
+  height: 64px;
+  border-bottom: 1px solid #dadce0;
+  display: flex;
+  align-items: center;
+  padding: 16px;
+}
+
+.day-header-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.day-name {
+  font-size: 18px;
+  font-weight: 400;
+  color: #3c4043;
+}
+
+.day-number {
+  font-size: 32px;
+  font-weight: 400;
+  color: #3c4043;
+}
+
+.day-number.today {
+  color: #1a73e8;
+  font-weight: 500;
+}
+
+.day-hour-cells {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.day-hour-cell {
+  height: 60px;
+  border-bottom: 1px solid #e8eaed;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.1s;
+}
+
+.day-hour-cell:hover {
+  background-color: #f8f9fa;
+}
+

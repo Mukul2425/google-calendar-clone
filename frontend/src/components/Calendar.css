@@ -1,0 +1,25 @@
+.calendar-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.calendar-header {
+  padding: 16px 32px;
+  border-bottom: 1px solid #dadce0;
+  background-color: #fff;
+}
+
+.calendar-title {
+  font-size: 22px;
+  font-weight: 400;
+  color: #3c4043;
+}
+
+.calendar-view {
+  flex: 1;
+  overflow: auto;
+  background-color: #fff;
+}
+

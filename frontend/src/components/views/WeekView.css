@@ -1,0 +1,90 @@
+.week-view {
+  padding: 16px 32px;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.week-grid {
+  display: flex;
+  height: 100%;
+  min-height: 1440px; /* 24 hours * 60px */
+}
+
+.week-time-column {
+  width: 64px;
+  border-right: 1px solid #dadce0;
+  flex-shrink: 0;
+}
+
+.week-header-spacer {
+  height: 64px;
+  border-bottom: 1px solid #dadce0;
+}
+
+.week-hour-marker {
+  height: 60px;
+  font-size: 11px;
+  color: #5f6368;
+  padding: 4px 8px;
+  text-align: right;
+  border-bottom: 1px solid #e8eaed;
+  position: relative;
+}
+
+.week-day-column {
+  flex: 1;
+  border-right: 1px solid #dadce0;
+  display: flex;
+  flex-direction: column;
+}
+
+.week-day-header {
+  height: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #dadce0;
+  padding: 8px;
+}
+
+.week-day-header.today {
+  background-color: #fef7e0;
+}
+
+.week-day-name {
+  font-size: 11px;
+  color: #5f6368;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.week-day-number {
+  font-size: 20px;
+  color: #3c4043;
+  margin-top: 4px;
+}
+
+.week-day-number.today {
+  color: #1a73e8;
+  font-weight: 500;
+}
+
+.week-hour-cells {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.week-hour-cell {
+  height: 60px;
+  border-bottom: 1px solid #e8eaed;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.1s;
+}
+
+.week-hour-cell:hover {
+  background-color: #f8f9fa;
+}
+
